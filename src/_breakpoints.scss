@@ -1,0 +1,7 @@
+@use "variables";
+
+:root {
+  @each $name, $value in variables.$breakpoints {
+    --toolscss-bp-#{$name}: #{$value};
+  }
+}
