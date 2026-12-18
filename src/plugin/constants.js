@@ -8,3 +8,24 @@ export const DEFAULT_BREAKPOINTS = {
   xl: "1280px",
   "2xl": "1536px",
 };
+export const DEFAULT_STATES = {
+  hover: "&:hover",
+  focus: "&:focus-visible",
+  "focus-within": "&:focus-within",
+  active: "&:active",
+  disabled: "&:disabled",
+  checked: "&:checked",
+};
+export const DEFAULT_EXTENSIONS = [
+  ".html",
+  ".js",
+  ".ts",
+  ".jsx",
+  ".tsx",
+  ".vue",
+  ".svelte",
+  ".php",
+];
+export const IGNORED_DIRS = ["node_modules"];
+export const DEFAULT_ROOT_FONT_SIZE = 16;
+export const DEFAULT_RANGE_SYNTAX = true;
